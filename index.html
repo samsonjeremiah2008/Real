@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Children's Day 💖</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      background:linear-gradient(135deg,#ff9ec4,#ffd6e7);
+      overflow:hidden;
+    }
+
+    .card{
+      width:350px;
+      background:white;
+      padding:30px;
+      border-radius:25px;
+      text-align:center;
+      box-shadow:0 10px 25px rgba(0,0,0,0.2);
+      animation:float 3s ease-in-out infinite;
+    }
+
+    @keyframes float{
+      0%{transform:translateY(0);}
+      50%{transform:translateY(-10px);}
+      100%{transform:translateY(0);}
+    }
+
+    h1{
+      color:#ff4f8b;
+      margin-bottom:15px;
+      font-size:30px;
+    }
+
+    p{
+      color:#444;
+      font-size:18px;
+      line-height:1.6;
+      margin-bottom:20px;
+    }
+
+    .emoji{
+      font-size:40px;
+      animation:bounce 1s infinite;
+    }
+
+    @keyframes bounce{
+      0%{transform:translateY(0);}
+      50%{transform:translateY(-10px);}
+      100%{transform:translateY(0);}
+    }
+
+    button{
+      padding:12px 25px;
+      border:none;
+      background:#ff4f8b;
+      color:white;
+      font-size:16px;
+      border-radius:30px;
+      cursor:pointer;
+      transition:0.3s;
+    }
+
+    button:hover{
+      background:#ff2f74;
+      transform:scale(1.05);
+    }
+
+    #surprise{
+      margin-top:20px;
+      color:#ff2f74;
+      font-size:20px;
+      font-weight:bold;
+      display:none;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="emoji">🎈💖🧸</div>
+
+    <h1>Happy Children's Day Baby ❤️</h1>
+
+    <p>
+      To my sweet girl 🌸<br><br>
+      Happy Children’s Day to the cutest baby girl ever 😘💕  
+      Even if you grow old, you’ll always be my little princess 👸💖
+      <br><br>
+      Are you a magician? ✨  
+      Because whenever I see you, every other girl disappears 😍
+    </p>
+
+    <button onclick="showMessage()">Click Me 💌</button>
+
+    <div id="surprise">
+      I love you forever babe 💕🥹✨
+    </div>
+  </div>
+
+  <script>
+    function showMessage(){
+      document.getElementById("surprise").style.display = "block";
+    }
+  </script>
+
+</body>
+</html>
